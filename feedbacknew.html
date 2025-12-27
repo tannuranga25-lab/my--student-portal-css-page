@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+    <style>
+        
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #fce4ec; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.form-container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px; 
+    border-top: 5px solid #d81b60; 
+}
+
+h2 {
+    text-align: center;
+    color: #d81b60;
+    margin-top: 0;
+}
+
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+    margin-top: 15px;
+}
+
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%; 
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+
+input:focus, textarea:focus, select:focus {
+    border-color: #d81b60;
+    outline: none;
+    box-shadow: 0 0 5px rgba(216, 27, 96, 0.3); 
+}
+
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #d81b60;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+
+button:hover {
+    background-color: #ad1457;
+}
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>We Value Your Feedback</h2>
+        <form>
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Enter your name">
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email">
+
+            <label for="rating">Rating</label>
+            <select id="rating">
+                <option>⭐⭐⭐⭐⭐ (Excellent)</option>
+                <option>⭐⭐⭐⭐ (Good)</option>
+                <option>⭐⭐⭐ (Average)</option>
+            </select>
+
+            <label for="comments">Comments</label>
+            <textarea id="comments" rows="4" placeholder="Share your thoughts..."></textarea>
+
+            <button type="submit">Submit Feedback</button>
+        </form>
+    </div>
+
+</body>
+</html>

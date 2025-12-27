@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact Us</title>
+     <link rel="stylesheet" href="contactus.css">
+</head>
+<body>
+
+    <header>
+            <h1>Welcome to My Student Portal</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="Courses.html">Courses</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+                <li><a href="grades.html">Grades</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+                
+            </ul>
+        </nav>
+        </header>
+
+        <main>
+            <h1>Contact us</h1>
+            <p>You can reach us using the methods below.</p>
+
+            <h2>Email Us</h2>
+            <p>For any general inquiries,please email us.</p>
+<p><a href="mailto:info@studentportal.com">info@studentportal.com</a></p>
+        
+
+            <h2>Call us</h2>
+            <p>For urgent matters,you can call our office</p>
+            <p><a href="tel:+912345678909">+91 (234) 567-8909</a></p>
+
+        
+
+            <h2>Our Address</h2>
+            <p>
+                Student Portal HQ<br>
+                123 Eternal University<br>
+                Baru sahib <br>
+                Himachal Pradesh<br>
+
+            </p>
+
+
+        </main>
+
+
+  <footer>
+            <p>&copy; 2025 My student Portal. All rights reserved.</p>
+        </footer>
+    
+</body>
+</html>
